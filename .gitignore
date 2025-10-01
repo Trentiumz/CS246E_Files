@@ -1,0 +1,8 @@
+/.DS_Store
+/.vscode
+/cat
+/cat.dSYM
+/cat.o
+/echo-impl.o
+/echo.o
+/gcm.cache
